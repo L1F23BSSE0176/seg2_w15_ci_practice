@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Parcel build output & cache
+dist/
+.parcel-cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS / OneDrive / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

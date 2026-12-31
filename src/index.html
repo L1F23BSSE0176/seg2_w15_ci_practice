@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CoreForge — Online computer store for custom desktops, laptops, workstations, and components built to order and stress-tested before shipping.">
+  <title>CoreForge — Custom Computers &amp; Laptops Online</title>
+  <link rel="stylesheet" href="../styles/index.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="CoreForge Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <rect x="2" y="2" width="24" height="24" rx="6" fill="currentColor" fill-opacity="0.14"/>
+            <path d="M9 10.5L14 7.5L19 10.5V17.5L14 20.5L9 17.5V10.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="14" cy="14" r="2.2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">CoreForge</span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#categories">Categories</a>
+        <a href="#systems">Systems</a>
+        <a href="#compare">Compare</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#consult" class="btn btn-primary btn-sm nav-cta">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Built to Order &bull; Ships Worldwide</p>
+          <h1>Computers built properly, shipped ready to work.</h1>
+          <p class="hero-lead">
+            Skip bloated retail builds and overpriced pre-configurations. Order custom desktops,
+            creator laptops, and compact workstations with transparent part lists and a 48-hour
+            thermal stress test before leaving our bench.
+          </p>
+          <div class="hero-actions">
+            <a href="#systems" class="btn btn-primary">Shop Featured Systems</a>
+            <a href="#consult" class="btn btn-ghost">Request Custom Build</a>
+          </div>
+
+          <dl class="hero-stats">
+            <div>
+              <dt>48 hr</dt>
+              <dd>Burn-in stability test</dd>
+            </div>
+            <div>
+              <dt>3 yr</dt>
+              <dd>Parts &amp; labor warranty</dd>
+            </div>
+            <div>
+              <dt>0</dt>
+              <dd>Pre-installed bloatware</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="rig-graphic">
+              <svg viewBox="0 0 360 280" width="100%" height="auto" fill="none">
+                <!-- Monitor behind -->
+                <rect x="34" y="28" width="210" height="136" rx="10" fill="#131a29" stroke="#334155" stroke-width="2"/>
+                <rect x="44" y="38" width="190" height="110" rx="4" fill="url(#screenGlow)"/>
+                <!-- Code/UI lines on monitor -->
+                <rect x="58" y="54" width="64" height="6" rx="3" fill="#60a5fa" opacity="0.9"/>
+                <rect x="58" y="68" width="110" height="5" rx="2.5" fill="#94a3b8" opacity="0.5"/>
+                <rect x="58" y="80" width="90" height="5" rx="2.5" fill="#94a3b8" opacity="0.4"/>
+                <rect x="58" y="96" width="52" height="36" rx="4" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.4"/>
+                <rect x="118" y="96" width="102" height="16" rx="4" fill="#1e293b"/>
+                <rect x="118" y="118" width="102" height="14" rx="4" fill="#1e293b"/>
+                <!-- Stand -->
+                <rect x="128" y="164" width="22" height="24" fill="#334155"/>
+                <rect x="102" y="186" width="74" height="7" rx="3.5" fill="#475569"/>
+                <!-- Desktop Tower -->
+                <rect x="234" y="52" width="96" height="162" rx="10" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+                <rect x="246" y="66" width="72" height="114" rx="6" fill="#111827" stroke="#1e293b"/>
+                <!-- Internal cooling rings -->
+                <circle cx="282" cy="98" r="18" stroke="#3b82f6" stroke-width="2.5" opacity="0.85"/>
+                <circle cx="282" cy="98" r="7" fill="#3b82f6" opacity="0.25"/>
+                <circle cx="282" cy="146" r="18" stroke="#38bdf8" stroke-width="2.5" opacity="0.65"/>
+                <circle cx="282" cy="146" r="7" fill="#38bdf8" opacity="0.2"/>
+                <!-- Front LED & power -->
+                <circle cx="256" cy="196" r="3" fill="#10b981"/>
+                <rect x="266" y="194" width="46" height="4" rx="2" fill="#334155"/>
+                <!-- Keyboard silhouette -->
+                <rect x="44" y="216" width="160" height="22" rx="5" fill="#1e293b" stroke="#334155"/>
+                <rect x="54" y="222" width="140" height="4" rx="2" fill="#475569"/>
+                <rect x="54" y="229" width="108" height="4" rx="2" fill="#334155"/>
+                <defs>
+                  <linearGradient id="screenGlow" x1="44" y1="38" x2="234" y2="148" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0f172a"/>
+                    <stop offset="1" stop-color="#172554"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="spec-badge">
+              <div class="spec-badge-top">
+                <span class="dot-live"></span>
+                <span class="spec-label">Bench Verified</span>
+              </div>
+              <p class="spec-title">Forge One Studio</p>
+              <p class="spec-meta">16-Core CPU &bull; 32 GB DDR5 &bull; 1 TB NVMe</p>
+              <div class="spec-row">
+                <span class="spec-temp">Peak load: 64&deg;C</span>
+                <span class="spec-price">$1,749</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Strip -->
+    <section id="categories" class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Browse by category</h2>
+          <p>Every category is stocked with current-generation hardware backed by local diagnostics.</p>
+        </div>
+
+        <div class="category-grid">
+          <a href="#systems" class="category-card">
+            <span class="cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="2" width="12" height="20" rx="2"/>
+                <line x1="10" y1="6" x2="14" y2="6"/>
+                <circle cx="12" cy="17" r="1"/>
+              </svg>
+            </span>
+            <h3>Prebuilt Desktops</h3>
+            <p>Quiet airflow towers for coding, rendering, and gaming.</p>
+          </a>
+
+          <a href="#systems" class="category-card">
+            <span class="cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="12" rx="2"/>
+                <path d="M2 20h20"/>
+              </svg>
+            </span>
+            <h3>Laptops &amp; Ultrabooks</h3>
+            <p>Lightweight metal chassis with matte high-DPI panels.</p>
+          </a>
+
+          <a href="#compare" class="category-card">
+            <span class="cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"/>
+                <rect x="9" y="9" width="6" height="6"/>
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+              </svg>
+            </span>
+            <h3>Components</h3>
+            <p>CPUs, GPUs, NVMe storage, memory kits, and power units.</p>
+          </a>
+
+          <a href="#consult" class="category-card">
+            <span class="cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <path d="M8 21h8M12 17v4"/>
+              </svg>
+            </span>
+            <h3>Monitors &amp; Gear</h3>
+            <p>Calibrated 4K displays, mechanical keyboards, and docks.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Systems -->
+    <section id="systems" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured ready-to-ship systems</h2>
+          <p>Assembled, updated, cable-managed, and insured to your doorstep within 3 to 5 business days.</p>
+        </div>
+
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <article class="product-card">
+            <div class="product-media media-slate">
+              <span class="badge badge-neutral">Ultrabook</span>
+              <svg viewBox="0 0 220 130" width="100%" height="130" fill="none" aria-hidden="true">
+                <rect x="38" y="18" width="144" height="84" rx="6" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+                <rect x="46" y="26" width="128" height="68" rx="2" fill="#1e293b"/>
+                <rect x="60" y="40" width="52" height="6" rx="3" fill="#60a5fa"/>
+                <rect x="60" y="52" width="84" height="4" rx="2" fill="#64748b"/>
+                <rect x="60" y="61" width="66" height="4" rx="2" fill="#475569"/>
+                <path d="M22 104h176l-10 10H32l-10-10z" fill="#334155"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3>Forge Air 14</h3>
+                <span class="rating" aria-label="4.8 out of 5 stars">&#9733; 4.8</span>
+              </div>
+              <p class="product-desc">Featherweight aluminum laptop engineered for software development and long travel days.</p>
+              <ul class="spec-chips">
+                <li>14&Prime; 2.8K Matte</li>
+                <li>16 GB LPDDR5</li>
+                <li>512 GB NVMe</li>
+              </ul>
+              <div class="product-footer">
+                <div class="price-block">
+                  <span class="price">$1,199</span>
+                  <span class="stock">In stock</span>
+                </div>
+                <a href="#consult" class="btn btn-outline btn-sm">Configure</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card product-featured">
+            <div class="product-media media-blue">
+              <span class="badge badge-primary">Best Seller</span>
+              <svg viewBox="0 0 220 130" width="100%" height="130" fill="none" aria-hidden="true">
+                <rect x="74" y="10" width="72" height="110" rx="8" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
+                <rect x="83" y="20" width="54" height="78" rx="4" fill="#111827"/>
+                <circle cx="110" cy="46" r="14" stroke="#3b82f6" stroke-width="2"/>
+                <circle cx="110" cy="78" r="14" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="88" cy="108" r="2.5" fill="#10b981"/>
+                <rect x="96" y="106" width="36" height="4" rx="2" fill="#334155"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3>Forge One Studio</h3>
+                <span class="rating" aria-label="4.9 out of 5 stars">&#9733; 4.9</span>
+              </div>
+              <p class="product-desc">Balanced workstation tower built for 4K video editing, Docker workloads, and compiling.</p>
+              <ul class="spec-chips">
+                <li>16-Core CPU</li>
+                <li>32 GB DDR5</li>
+                <li>1 TB Gen4 SSD</li>
+              </ul>
+              <div class="product-footer">
+                <div class="price-block">
+                  <span class="price">$1,749</span>
+                  <span class="stock">Ships in 48h</span>
+                </div>
+                <a href="#consult" class="btn btn-primary btn-sm">Configure</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card">
+            <div class="product-media media-dark">
+              <span class="badge badge-neutral">High Performance</span>
+              <svg viewBox="0 0 220 130" width="100%" height="130" fill="none" aria-hidden="true">
+                <rect x="64" y="10" width="92" height="110" rx="8" fill="#0b0f17" stroke="#475569" stroke-width="2"/>
+                <rect x="74" y="20" width="72" height="78" rx="4" fill="#111827"/>
+                <rect x="82" y="30" width="56" height="14" rx="3" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.6"/>
+                <rect x="82" y="54" width="56" height="8" rx="2" fill="#2563eb"/>
+                <rect x="82" y="68" width="56" height="18" rx="3" fill="#1e293b"/>
+                <circle cx="80" cy="108" r="2.5" fill="#10b981"/>
+                <rect x="88" y="106" width="52" height="4" rx="2" fill="#334155"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3>Forge Pulse Pro</h3>
+                <span class="rating" aria-label="4.9 out of 5 stars">&#9733; 4.9</span>
+              </div>
+              <p class="product-desc">High-airflow gaming and 3D rendering rig with whisper-quiet liquid cooling under load.</p>
+              <ul class="spec-chips">
+                <li>16 GB VRAM GPU</li>
+                <li>32 GB DDR5</li>
+                <li>2 TB NVMe</li>
+              </ul>
+              <div class="product-footer">
+                <div class="price-block">
+                  <span class="price">$2,299</span>
+                  <span class="stock">In stock</span>
+                </div>
+                <a href="#consult" class="btn btn-outline btn-sm">Configure</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card">
+            <div class="product-media media-slate">
+              <span class="badge badge-neutral">Compact</span>
+              <svg viewBox="0 0 220 130" width="100%" height="130" fill="none" aria-hidden="true">
+                <rect x="52" y="42" width="116" height="50" rx="8" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+                <rect x="64" y="56" width="58" height="4" rx="2" fill="#334155"/>
+                <rect x="64" y="66" width="58" height="4" rx="2" fill="#334155"/>
+                <rect x="64" y="76" width="40" height="4" rx="2" fill="#334155"/>
+                <circle cx="148" cy="67" r="6" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row">
+                <h3>Forge Node Mini</h3>
+                <span class="rating" aria-label="4.7 out of 5 stars">&#9733; 4.7</span>
+              </div>
+              <p class="product-desc">Desk-friendly 1.2L mini PC supporting dual 4K displays for home labs and offices.</p>
+              <ul class="spec-chips">
+                <li>Dual 4K Output</li>
+                <li>32 GB RAM</li>
+                <li>1 TB NVMe</li>
+              </ul>
+              <div class="product-footer">
+                <div class="price-block">
+                  <span class="price">$899</span>
+                  <span class="stock">In stock</span>
+                </div>
+                <a href="#consult" class="btn btn-outline btn-sm">Configure</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section id="why-us" class="section section-dark">
+      <div class="container">
+        <div class="section-head section-head-light">
+          <h2>Why builders skip big-box stores</h2>
+          <p>No mystery motherboards, no single-channel RAM shortcuts, and no call-center runaround.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-item">
+            <span class="benefit-num">01</span>
+            <h3>Exact part transparency</h3>
+            <p>Every invoice lists exact brands and model numbers for the board, RAM, SSD, and power supply.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-num">02</span>
+            <h3>48-hour thermal QA</h3>
+            <p>Sustained CPU, GPU, and memory diagnostics with a signed temperature report inside every box.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-num">03</span>
+            <h3>Standard upgradeable parts</h3>
+            <p>Zero proprietary screws or locked power supplies—swap storage or RAM yourself without voiding warranty.</p>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-num">04</span>
+            <h3>Direct engineer support</h3>
+            <p>Talk directly to the technician who built and benchmarked your machine when you need help.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section id="compare" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Compare desktop tiers</h2>
+          <p>Pick a baseline configuration, then adjust storage, memory, or cooling in your quote request.</p>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Desktop tier comparison" tabindex="0">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Specification</th>
+                <th scope="col">Forge Node Mini</th>
+                <th scope="col" class="col-highlight">Forge One Studio</th>
+                <th scope="col">Forge Pulse Pro</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Processor</th>
+                <td>8-Core Mobile Tier</td>
+                <td class="col-highlight">16-Core Desktop Tier</td>
+                <td>16-Core Unlocked Tier</td>
+              </tr>
+              <tr>
+                <th scope="row">Graphics</th>
+                <td>Integrated High-Efficiency</td>
+                <td class="col-highlight">12–16 GB Dedicated GPU</td>
+                <td>16 GB Flagship GPU</td>
+              </tr>
+              <tr>
+                <th scope="row">Memory</th>
+                <td>32 GB DDR5</td>
+                <td class="col-highlight">32 GB DDR5 (4 slots)</td>
+                <td>32 GB DDR5-6000 (4 slots)</td>
+              </tr>
+              <tr>
+                <th scope="row">Storage</th>
+                <td>1 TB NVMe Gen4</td>
+                <td class="col-highlight">1 TB NVMe Gen4</td>
+                <td>2 TB NVMe Gen4</td>
+              </tr>
+              <tr>
+                <th scope="row">Cooling</th>
+                <td>Low-noise vapor fan</td>
+                <td class="col-highlight">Dual-tower air cooler</td>
+                <td>240 mm liquid AIO</td>
+              </tr>
+              <tr>
+                <th scope="row">Warranty</th>
+                <td>3-Year Parts &amp; Labor</td>
+                <td class="col-highlight">3-Year Priority Swap</td>
+                <td>3-Year Priority Swap</td>
+              </tr>
+              <tr>
+                <th scope="row">Starting Price</th>
+                <td><strong>$899</strong></td>
+                <td class="col-highlight"><strong>$1,749</strong></td>
+                <td><strong>$2,299</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Feedback from recent buyers</h2>
+          <p>Verified purchasers running CoreForge hardware across engineering, design, and gaming.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <figure class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              &ldquo;Cable management was cleaner than anything I have built myself. Booted into a clean OS in seconds and stayed under 65&deg;C through an entire Blender render.&rdquo;
+            </blockquote>
+            <figcaption>
+              <strong>Tariq Mahmood</strong>
+              <span>3D Environment Artist &bull; Forge One Studio</span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              &ldquo;Battery life on the Air 14 easily handles a full day of classes, IDE builds, and browser tabs without hunting for an outlet.&rdquo;
+            </blockquote>
+            <figcaption>
+              <strong>Hannah Patel</strong>
+              <span>Computer Science Student &bull; Forge Air 14</span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              &ldquo;The parts invoice sold me. Every component was named up front instead of vague &lsquo;750W PSU&rsquo; marketing text. Worth every dollar.&rdquo;
+            </blockquote>
+            <figcaption>
+              <strong>David Kim</strong>
+              <span>Systems Engineer &bull; Forge Pulse Pro</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote / Consultation Form -->
+    <section id="consult" class="section">
+      <div class="container consult-grid">
+        <div class="consult-copy">
+          <p class="eyebrow">Custom Configuration</p>
+          <h2>Need a specific workload build?</h2>
+          <p>
+            Tell us the software you run and your ceiling budget. A build engineer replies within
+            one business day with an itemized part list and accurate lead time—no pushy upsells.
+          </p>
+          <ul class="check-list">
+            <li>Itemized price breakdown per component</li>
+            <li>Noise, wattage, and thermal estimates</li>
+            <li>No deposit required to review a quote</li>
+          </ul>
+        </div>
+
+        <form class="consult-form" action="#" method="post">
+          <div class="form-row">
+            <div class="field">
+              <label for="full-name">Full name</label>
+              <input type="text" id="full-name" name="name" placeholder="Alex Mercer" required>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="use-case">Primary workload</label>
+              <select id="use-case" name="use_case" required>
+                <option value="">Select an option</option>
+                <option value="dev">Software Development &amp; VMs</option>
+                <option value="creative">Video Editing / 3D Rendering</option>
+                <option value="gaming">High-Refresh Gaming</option>
+                <option value="office">Office &amp; Everyday Use</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="budget">Target budget (USD)</label>
+              <select id="budget" name="budget" required>
+                <option value="">Select range</option>
+                <option value="under-1000">Under $1,000</option>
+                <option value="1000-1800">$1,000 &ndash; $1,800</option>
+                <option value="1800-2500">$1,800 &ndash; $2,500</option>
+                <option value="over-2500">$2,500+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="notes">Software, monitor resolution, or part preferences</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Example: Dual 1440p monitors, quiet fan profile, prefer 2 TB SSD..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Request Itemized Quote</button>
+          <p class="form-note">Static demo form &mdash; connect to a backend endpoint or form service before launching.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-light">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+              <rect x="2" y="2" width="24" height="24" rx="6" fill="currentColor" fill-opacity="0.2"/>
+              <path d="M9 10.5L14 7.5L19 10.5V17.5L14 20.5L9 17.5V10.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="14" cy="14" r="2.2" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-name">CoreForge</span>
+        </a>
+        <p>Precision-assembled desktops, laptops, and components tested properly before shipping.</p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#systems">Prebuilt Desktops</a></li>
+          <li><a href="#systems">Laptops &amp; Ultrabooks</a></li>
+          <li><a href="#compare">Compare Tiers</a></li>
+          <li><a href="#consult">Custom Builds</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#why-us">3-Year Warranty</a></li>
+          <li><a href="#why-us">Burn-in Diagnostics</a></li>
+          <li><a href="#consult">Shipping &amp; Returns</a></li>
+          <li><a href="#consult">Contact Engineers</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:support@coreforge.example">support@coreforge.example</a></li>
+          <li>Mon &ndash; Sat, 9:00 AM &ndash; 6:00 PM</li>
+          <li>Insured courier delivery</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 CoreForge Computers. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#top">Privacy</a>
+        <a href="#top">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+node_modules
+dist
+.parcel-cache
+.git
+.github
+.gitignore
+.dockerignore
+Dockerfile
+*.log
+.env
+.env.*
+.vscode
+.idea
